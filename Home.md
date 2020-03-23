@@ -1,0 +1,16 @@
+Welcome to the UltimateApp wiki!
+
+# Application specifications
+
+This issue is not to be assigned and treated. It gathers the specifications of the app.
+
+![image](https://user-images.githubusercontent.com/3810795/77257176-fd4d6200-6c72-11ea-907c-3aee8b890e71.png)
+
+![image](https://user-images.githubusercontent.com/3810795/77257225-44d3ee00-6c73-11ea-8213-2bb5fa411f0b.png)
+
+- The user enters the app through the home page (screen 1)
+- When the user selects 'Fitness' or 'Frisbee' on homepage (screen 1), he is redirected to the 'Fitness/frisbee' drills (screen 2) page (only drills from relevant type are displayed)
+  - From a drills list page (screen2), he can select a specific drill and be redirected to the relevant drill presentation page (screen 3)
+    - From dril presentation page, the user can access a video/animation page specific to the drill (screen 6)
+  - He can also use filters to see specific drills on the drill list page (screen 4)
+- When the user selects 'Training', he is redirected to the list of drills contained in this specific training (not specified yet, see screen 5)
