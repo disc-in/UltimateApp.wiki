@@ -2,15 +2,6 @@ Welcome to the UltimateApp wiki!
 
 # Application specifications
 
-This issue is not to be assigned and treated. It gathers the specifications of the app.
-
-![image](https://user-images.githubusercontent.com/3810795/77257176-fd4d6200-6c72-11ea-907c-3aee8b890e71.png)
-
-![image](https://user-images.githubusercontent.com/3810795/77257225-44d3ee00-6c73-11ea-8213-2bb5fa411f0b.png)
-
-![page4 (1)](https://user-images.githubusercontent.com/56125567/77332917-f8e08200-6d22-11ea-81b1-d37ae34c5bcd.PNG)
-
-
 ## User experience
 - The user enters the app through the home page (screen 1)
 - When the user selects 'Fitness' or 'Frisbee' on homepage (screen 1), he is redirected to the 'Fitness/frisbee' drills (screen 2) page (only drills from relevant type are displayed)
@@ -21,5 +12,13 @@ This issue is not to be assigned and treated. It gathers the specifications of t
 
 ## Vocabulary (= data structures)
 
-- A drill : is an exercise. It can contain step. Ex : a fitness drill could be "Upper body strength" with several steps "10 push ups", "1 min plank" and "10 pull ups"
-- A training gathers several drills that have a common objective. It may be applied directly by a coach as a session for his team
+- A **drill** : is an exercise. It can contain **step**. Ex : a fitness drill could be "Upper body strength" with several steps "10 push ups", "1 min plank" and "10 pull ups"
+- A **training** gathers several drills that have a common objective. It may be applied directly by a coach as a session for his team
+
+## Wireframes
+
+![image](https://user-images.githubusercontent.com/3810795/77257176-fd4d6200-6c72-11ea-907c-3aee8b890e71.png)
+
+![image](https://user-images.githubusercontent.com/3810795/77257225-44d3ee00-6c73-11ea-8213-2bb5fa411f0b.png)
+
+![page4 (1)](https://user-images.githubusercontent.com/56125567/77332917-f8e08200-6d22-11ea-81b1-d37ae34c5bcd.PNG)
