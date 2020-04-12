@@ -12,7 +12,7 @@ Welcome to the UltimateApp wiki!
 
 ## Vocabulary (= data structures)
 
-- A **drill** : is an exercise. It can contain **step**. Ex : a fitness drill could be "Upper body strength" with several steps "10 push ups", "1 min plank" and "10 pull ups"
+- A **drill** : is an exercise. It can contain **steps**. Eg. a fitness drill could be "Upper body strength" with several steps : "10 push ups", "1 min plank" and "10 pull ups".
 - A **training** gathers several drills that have a common objective. It may be applied directly by a coach as a session for his team
 
 ## Wireframes
