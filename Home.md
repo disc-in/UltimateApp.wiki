@@ -35,8 +35,8 @@ Drill{
     steps: Step[]
 }
 Step{
-    sourceType: 'youtube' | 'vimeo' | 'animation'
-source: string | complex animation object
+    illustrationType: 'youtube' | 'vimeo' | 'animation'
+    source: string | complex animation object
     title, description
 }
 
