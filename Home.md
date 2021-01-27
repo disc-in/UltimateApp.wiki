@@ -1,6 +1,6 @@
 Welcome to the UltimateApp wiki!
 
-# Application specifications
+# Application initial specifications
 
 ## User experience
 - The user enters the app through the home page (screen 1)
