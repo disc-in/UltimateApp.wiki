@@ -4,6 +4,7 @@ Welcome to the Disc In wiki!
 
 - Github: store and organize the code and releases, as well as bug reports and ideas in issues
 - Slack: day-to-day communication between contributors
+- Facebook / Instagram: communication with the community
 - Google Gmail: communicate with users by email
 - Google Drive: store apk and ipa of various versions of the app, as well as gathering feedbacks and other files
 - Firebase:
