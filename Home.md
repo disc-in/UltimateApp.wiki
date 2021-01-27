@@ -1,5 +1,15 @@
 Welcome to the Disc In wiki!
 
+# Tools
+
+- Github: store and organize the code and releases, as well as bug reports and ideas in issues
+- Slack: day-to-day communication between contributors
+- Google Gmail: communicate with users by email
+- Google Drive: store apk and ipa of various versions of the app, as well as gathering feedbacks and other files
+- Firebase:
+  - Realtime Database: store plays shared by the users through the app
+  - Dynamic link: create links so that users can share content
+
 # Application initial specifications
 
 ## User experience
@@ -14,6 +24,7 @@ Welcome to the Disc In wiki!
 
 - A **drill** : is an exercise. It can contain **steps**. Eg. a fitness drill could be "Upper body strength" with several steps : "10 push ups", "1 min plank" and "10 pull ups".
 - A **training** gathers several drills that have a common objective. It may be applied directly by a coach as a session for his team
+- A **program** gathers trainings that share a common topic.
 
 
 ```graphql
@@ -35,15 +46,15 @@ Drill{
     steps: Step[]
 }
 Step{
-    illustrationType: 'youtube' | 'vimeo' | 'animation'
-    source: string | complex animation object
+    youtube: string (link to video)
+    vimeo: string (link to video)
+    animation: complex animation object
     title, description
 }
-
 ```
 
 
-## Wireframes
+## Initial Wireframes
 
 ![image](https://user-images.githubusercontent.com/3810795/77257176-fd4d6200-6c72-11ea-907c-3aee8b890e71.png)
 
