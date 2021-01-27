@@ -1,4 +1,4 @@
-Welcome to the UltimateApp wiki!
+Welcome to the Disc In wiki!
 
 # Application initial specifications
 
